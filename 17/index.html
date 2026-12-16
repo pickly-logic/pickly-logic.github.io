@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What one return really costs · Prickly Logic</title><meta name="description" content="A return costs you the shipping both ways and handling, on top of the profit you didn&#x27;t make. Here&#x27;s how to measure it in sales.">
+<style>
+:root{--paper:#F3EDE2;--ink:#171512;--soft:#6B6257;--bloom:#FF4F8B;--hi:#E4FF4A;--teal:#1F5E5B;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+main{max-width:680px;margin:auto;padding:40px 20px 80px}
+h1{font:700 40px/1.05 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.03em;margin:.2em 0 .4em}
+h2{font:700 24px/1.2 "Space Grotesk",system-ui,sans-serif;margin:1.6em 0 .4em}
+a{color:var(--teal);font-weight:600}
+.kicker{display:inline-block;background:var(--teal);color:#fff;border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.card{background:var(--card);border-radius:20px;padding:20px 22px;margin:14px 0;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.card h2,.card h3{margin:0 0 6px;font:700 20px/1.25 "Space Grotesk",system-ui,sans-serif}
+.num{color:var(--soft);font-size:14px;font-weight:700}
+pre{position:relative;background:#14110F;color:#F3EDE2;border-radius:14px;padding:18px 16px;overflow-x:auto;font:14px/1.5 ui-monospace,Menlo,monospace}
+button.copy{position:absolute;top:10px;right:10px;background:var(--hi);border:0;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer}
+.links a{display:block;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:12px 16px;margin:10px 0;text-decoration:none;color:var(--ink)}
+.calc label{display:block;font-weight:700;margin-top:12px}.calc input{width:100%;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--ink)}
+.result{font:700 28px/1.2 "Space Grotesk",system-ui,sans-serif;background:var(--hi);border-radius:14px;padding:14px 16px;margin-top:16px}
+footer{color:var(--soft);font-size:14px;margin-top:48px}
+</style><main><span class="kicker">Page 17 · E-commerce mechanics</span><h1>What one return really costs</h1><p>A return costs you the shipping both ways and handling, on top of the profit you didn&#x27;t make. Here&#x27;s how to measure it in sales.</p><h2>The formula</h2><pre><code>return_cost = ship_out + ship_back + handling
+sales_wiped = return_cost / profit_per_order
+# $8 + $8 + $3 = $19; $19 / $12 = 1.6</code></pre><h2>If the item can&#x27;t be resold</h2><p>Add its cost to return_cost. That&#x27;s often the biggest number.</p><h2>Where to look first</h2><p>The products with the highest return rate. The cause is usually the listing: size, color, or a photo that oversells.</p><footer>Prickly Logic · useful tech, slightly hostile delivery · <a href="../">all pages</a></footer></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=()=>{navigator.clipboard.writeText(p.querySelector('code').innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)};p.appendChild(b)})</script></html>

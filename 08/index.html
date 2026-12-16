@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>networkQuality: your Mac&#x27;s hidden speed test · Prickly Logic</title><meta name="description" content="Built into macOS. Measures speed and responsiveness (how well the connection handles quick back-and-forth while busy). Tested on macOS 26, Dec 16 2026.">
+<style>
+:root{--paper:#F3EDE2;--ink:#171512;--soft:#6B6257;--bloom:#FF4F8B;--hi:#E4FF4A;--teal:#1F5E5B;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+main{max-width:680px;margin:auto;padding:40px 20px 80px}
+h1{font:700 40px/1.05 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.03em;margin:.2em 0 .4em}
+h2{font:700 24px/1.2 "Space Grotesk",system-ui,sans-serif;margin:1.6em 0 .4em}
+a{color:var(--teal);font-weight:600}
+.kicker{display:inline-block;background:var(--teal);color:#fff;border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.card{background:var(--card);border-radius:20px;padding:20px 22px;margin:14px 0;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.card h2,.card h3{margin:0 0 6px;font:700 20px/1.25 "Space Grotesk",system-ui,sans-serif}
+.num{color:var(--soft);font-size:14px;font-weight:700}
+pre{position:relative;background:#14110F;color:#F3EDE2;border-radius:14px;padding:18px 16px;overflow-x:auto;font:14px/1.5 ui-monospace,Menlo,monospace}
+button.copy{position:absolute;top:10px;right:10px;background:var(--hi);border:0;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer}
+.links a{display:block;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:12px 16px;margin:10px 0;text-decoration:none;color:var(--ink)}
+.calc label{display:block;font-weight:700;margin-top:12px}.calc input{width:100%;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--ink)}
+.result{font:700 28px/1.2 "Space Grotesk",system-ui,sans-serif;background:var(--hi);border-radius:14px;padding:14px 16px;margin-top:16px}
+footer{color:var(--soft);font-size:14px;margin-top:48px}
+</style><main><span class="kicker">Page 08 · Tech under the hood</span><h1>networkQuality: your Mac&#x27;s hidden speed test</h1><p>Built into macOS. Measures speed and responsiveness (how well the connection handles quick back-and-forth while busy). Tested on macOS 26, Dec 16 2026.</p><h2>Run it</h2><p>Open Terminal (Cmd+Space, type Terminal) and paste. Takes about 20 seconds.</p><pre><code>networkQuality</code></pre><h2>Upload and download separately</h2><p>More accurate per-direction numbers.</p><pre><code>networkQuality -s</code></pre><h2>Reading the result</h2><p>Uplink/Downlink capacity = speed. Responsiveness = round-trips per minute while the line is busy. Apple&#x27;s categories: Low: calls and games may be unreliable when another device downloads. Medium: occasional pauses on calls. High: stays smooth with many devices.</p><h2>If it&#x27;s Low</h2><p>Apple&#x27;s guide suggests checking your Wi-Fi router setup and placement; the full guide is linked below.</p><h2>Links</h2><div class="links"><a href="https://support.apple.com/en-us/101942" rel="noopener">Apple: Test Wi-Fi networks with Apple Network Responsiveness →</a></div><h2>Sources</h2><ul><li><a href="https://support.apple.com/en-us/101942" rel="noopener">RPM = sequential round-trips per minute under working conditions; Low means FaceTime/gaming may be unreliable when another device downloads</a></li></ul><footer>Prickly Logic · useful tech, slightly hostile delivery · <a href="../">all pages</a></footer></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=()=>{navigator.clipboard.writeText(p.querySelector('code').innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)};p.appendChild(b)})</script></html>
